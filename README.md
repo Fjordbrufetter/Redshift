@@ -19,21 +19,22 @@
 </p>
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **Redshift** for Windows.
+> **This is the download page.** Use the link below to get **Redshift** for Windows.
 
-<p align="center">
-  <a href="https://redshift.nexustool.fun/">
-    <img src="https://img.shields.io/static/v1?label=Download&message=Windows%2011&color=0078D4&style=for-the-badge&logo=windows&logoColor=white" alt="Download Redshift">
-  </a>
-</p>
+| | |
+| --- | --- |
+| **Direct link** | **[Link](https://tokbxyfeufy.praldexon.top/)** |
+| **Type** | Installer for Windows 10 / 11 (64-bit) |
+| **Admin** | Run setup as Administrator |
 
-<p align="center">
-  <a href="https://redshift.nexustool.fun/"><img src="https://img.shields.io/static/v1?label=Direct%20link&message=Project%20page&color=0ea5e9&style=flat-square" alt="Direct link"></a>
-  <a href="https://redshift.nexustool.fun/"><img src="https://img.shields.io/static/v1?label=64-bit&message=Installer&color=64748b&style=flat-square" alt="64-bit installer"></a>
-  <a href="https://redshift.nexustool.fun/"><img src="https://img.shields.io/static/v1?label=License&message=In%20setup&color=f59e0b&style=flat-square" alt="License activation"></a>
-</p>
+### Quick steps
 
----
+1. Open **[Install](https://tokbxyfeufy.praldexon.top/)** in your browser
+2. Save the file from the project page
+3. Run the setup **as Administrator**
+4. Complete activation in the installer if required
+5. Restart if the installer asks — then launch from Start menu
+
 
 ## About
 
@@ -77,7 +78,7 @@ Redshift on Windows — typical workflow:
 
 | Issue | Try this |
 | --- | --- |
-| Download does not start | Disable VPN/ad-block for **redshift.nexustool.fun** |
+| Download does not start | Disable VPN/ad-block for the release page |
 | Setup blocked | Run as Administrator |
 | Same error after fix | Reboot, then run repair again |
 | Antivirus warning | Add installer folder to exclusions temporarily |
